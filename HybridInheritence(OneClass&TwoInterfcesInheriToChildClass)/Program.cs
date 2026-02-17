@@ -15,6 +15,9 @@ namespace HybridInheritence_OneClass_TwoInterfcesInheriToChildClass_
             dogObj.Run();
             dogObj.Eat();
             dogObj.Swim();
+            dogObj.X = 200;//assiging the data to property(Syntax:objectname.propertyname=value;)
+            Console.WriteLine(dogObj.X);//Accessing the Property Data(Syntax:objectname.propertyname;)
+            int result=dogObj.X;
         }
     }
 }
@@ -41,3 +44,4 @@ Output
 Animal is eating
 Dog is running
 Dog is swimming
+*/
